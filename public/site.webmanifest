@@ -1,7 +1,7 @@
 {
-  "name": "{{TOOL_NAME}}",
-  "short_name": "{{TOOL_SHORT_NAME}}",
-  "description": "{{TOOL_DESCRIPTION}}",
+  "name": "Lorem Ipsum Generator",
+  "short_name": "Lorem Ipsum",
+  "description": "Generate lorem ipsum placeholder text instantly. Choose paragraphs, sentences, words, or lists. Copy as plain text, HTML, or Markdown — no login required.",
   "icons": [
     {
       "src": "/favicon.svg",
@@ -22,7 +22,7 @@
       "purpose": "any maskable"
     }
   ],
-  "theme_color": "{{BRAND_COLOR}}",
+  "theme_color": "#0ea5e9",
   "background_color": "#ffffff",
   "display": "standalone",
   "orientation": "portrait-primary",
